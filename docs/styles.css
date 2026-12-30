@@ -592,6 +592,10 @@ main > section + section {
   text-align: left;
 }
 
+.site-footer p + p {
+  margin-top: 0.7rem;
+}
+
 /* ---------- 論証ページ ---------- */
 
 .article-header {
